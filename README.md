@@ -1,4 +1,9 @@
-## Hi there 👋
+## What is Mallongigi
+Mallongigi is a free, ad-free podcast client where you can manage your podcast subscriptions. 
+In addition to supporting chapter markers, chapter images, and transcript display, Mallongigi 
+also supports video podcasts.
+
+Mor Information : [Homepage in German](https://www.mallongigi.de).
 
 <!--
 **mallongigi/Mallongigi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
